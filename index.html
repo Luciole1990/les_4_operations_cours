@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cours : Les 4 Opérations - CAP AEPE</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        header p {
+            font-size: 1.1em;
+            opacity: 0.95;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .operation-section {
+            background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            color: white;
+        }
+
+        .operation-section h2 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+        }
+
+        .operation-section h3 {
+            font-size: 1.2em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            text-decoration: underline;
+        }
+
+        .operation-section p {
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        .operation-section ul {
+            margin-left: 20px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        .operation-section li {
+            margin-bottom: 8px;
+            line-height: 1.8;
+        }
+
+        .operation-section strong {
+            font-weight: bold;
+        }
+
+        .example-box {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px 0;
+            border-left: 4px solid white;
+        }
+
+        .conseil-box {
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 25px 0;
+            color: white;
+        }
+
+        .conseil-box h3 {
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+        }
+
+        .conseil-box ul {
+            margin-left: 20px;
+        }
+
+        .conseil-box li {
+            margin-bottom: 10px;
+            line-height: 1.8;
+        }
+
+        footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            font-style: italic;
+        }
+
+        .btn-exercices {
+            margin-top: 20px;
+            padding: 15px 40px;
+            font-size: 1.2em;
+            font-weight: bold;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-exercices:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+        }
+
+        .btn-pdf {
+            margin-top: 20px;
+            padding: 15px 40px;
+            font-size: 1.2em;
+            font-weight: bold;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(240, 147, 251, 0.4);
+            margin-right: 10px;
+        }
+
+        .btn-pdf:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(240, 147, 251, 0.6);
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+            }
+            .btn-exercices, .btn-pdf {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>➕➖✖️➗ Les 4 Opérations</h1>
+            <p>CAP Accompagnant Éducatif Petite Enfance - Rappel de cours</p>
+        </header>
+
+        <div class="content">
+            <!-- ADDITION -->
+            <div class="operation-section">
+                <h2>➕ L'Addition</h2>
+                <p><strong>Définition :</strong> L'addition permet de calculer un total en réunissant plusieurs quantités.</p>
+                
+                <h3>Vocabulaire professionnel :</h3>
+                <ul>
+                    <li>Les nombres à additionner = les <strong>termes</strong></li>
+                    <li>Le résultat = la <strong>somme</strong></li>
+                </ul>
+
+                <div class="example-box">
+                    <strong>Exemple en crèche :</strong><br>
+                    Le matin, 8 enfants sont présents. L'après-midi, 5 autres arrivent.<br>
+                    <strong>Calcul :</strong> 8 + 5 = 13 enfants au total
+                </div>
+
+                <p><strong>Astuce :</strong> Pour vérifier ton addition, commence par le nombre le plus grand puis ajoute les autres.</p>
+            </div>
+
+            <!-- SOUSTRACTION -->
+            <div class="operation-section">
+                <h2>➖ La Soustraction</h2>
+                <p><strong>Définition :</strong> La soustraction permet de calculer une différence, un reste ou un écart entre deux quantités.</p>
+                
+                <h3>Vocabulaire professionnel :</h3>
+                <ul>
+                    <li>Le nombre de départ = le <strong>minuende</strong></li>
+                    <li>Le nombre retiré = le <strong>soustracteur</strong></li>
+                    <li>Le résultat = la <strong>différence</strong> ou le <strong>reste</strong></li>
+                </ul>
+
+                <div class="example-box">
+                    <strong>Exemple en crèche :</strong><br>
+                    Il y avait 20 couches. Tu en as utilisé 7.<br>
+                    <strong>Calcul :</strong> 20 - 7 = 13 couches restantes
+                </div>
+
+                <p><strong>Astuce :</strong> Pour vérifier ta soustraction, additionne le résultat avec le nombre retiré : tu dois retrouver le nombre de départ.</p>
+            </div>
+
+            <!-- MULTIPLICATION -->
+            <div class="operation-section">
+                <h2>✖️ La Multiplication</h2>
+                <p><strong>Définition :</strong> La multiplication est une addition répétée. Elle permet de calculer rapidement des quantités identiques.</p>
+                
+                <h3>Vocabulaire professionnel :</h3>
+                <ul>
+                    <li>Les nombres multipliés = les <strong>facteurs</strong></li>
+                    <li>Le résultat = le <strong>produit</strong></li>
+                </ul>
+
+                <div class="example-box">
+                    <strong>Exemple en crèche :</strong><br>
+                    Chaque enfant doit boire 3 biberons par jour. Il y a 6 enfants.<br>
+                    <strong>Calcul :</strong> 3 × 6 = 18 biberons à préparer<br>
+                    <em>(C'est plus rapide que 3 + 3 + 3 + 3 + 3 + 3 !)</em>
+                </div>
+
+                <p><strong>Astuces :</strong></p>
+                <ul>
+                    <li>L'ordre n'a pas d'importance : 3 × 6 = 6 × 3</li>
+                    <li>Multiplier par 10 : ajoute un zéro (5 × 10 = 50)</li>
+                    <li>Multiplier par 100 : ajoute deux zéros (5 × 100 = 500)</li>
+                </ul>
+            </div>
+
+            <!-- DIVISION -->
+            <div class="operation-section">
+                <h2>➗ La Division</h2>
+                <p><strong>Définition :</strong> La division permet de partager une quantité en parts égales ou de savoir combien de fois une quantité est contenue dans une autre.</p>
+                
+                <h3>Vocabulaire professionnel :</h3>
+                <ul>
+                    <li>Le nombre à diviser = le <strong>dividende</strong></li>
+                    <li>Le nombre qui divise = le <strong>diviseur</strong></li>
+                    <li>Le résultat = le <strong>quotient</strong></li>
+                    <li>Ce qui reste = le <strong>reste</strong></li>
+                </ul>
+
+                <div class="example-box">
+                    <strong>Exemple en crèche :</strong><br>
+                    Tu as 24 gâteaux à partager équitablement entre 4 enfants.<br>
+                    <strong>Calcul :</strong> 24 ÷ 4 = 6 gâteaux par enfant
+                </div>
+
+                <p><strong>Astuces :</strong></p>
+                <ul>
+                    <li>Diviser par 10 : enlève un zéro (50 ÷ 10 = 5)</li>
+                    <li>Diviser par 100 : enlève deux zéros (500 ÷ 100 = 5)</li>
+                    <li>Pour vérifier : multiplie le résultat par le diviseur, tu dois retrouver le nombre de départ</li>
+                </ul>
+            </div>
+
+            <!-- CONSEILS PRATIQUES -->
+            <div class="conseil-box">
+                <h3>💡 Conseils pour bien réussir en contexte professionnel</h3>
+                <ul>
+                    <li><strong>Lis bien l'énoncé :</strong> identifie les mots-clés (total, reste, chacun, partager, augmenter...)</li>
+                    <li><strong>Visualise la situation :</strong> imagine concrètement la scène en crèche</li>
+                    <li><strong>Choisis la bonne opération :</strong>
+                        <ul>
+                            <li>Réunir, ajouter → Addition</li>
+                            <li>Enlever, reste → Soustraction</li>
+                            <li>Plusieurs fois la même chose → Multiplication</li>
+                            <li>Partager, par personne → Division</li>
+                        </ul>
+                    </li>
+                    <li><strong>Vérifie toujours :</strong> relis ta réponse et demande-toi si elle est logique</li>
+                    <li><strong>N'oublie pas les unités :</strong> enfants, couches, euros, litres...</li>
+                </ul>
+            </div>
+        </div>
+
+        <footer>
+            <p>💡 Maintenant que tu as revu le cours, entraîne-toi avec les exercices !</p>
+            <p>Bon courage ! 🌟</p>
+            <button onclick="window.print()" class="btn-pdf">📄 Télécharger en PDF</button>
+            <button onclick="window.location.href='https://luciole1990.github.io/les_4_operations'" class="btn-exercices">Faire les exercices ✏️</button>
+        </footer>
+    </div>
+</body>
+</html>
